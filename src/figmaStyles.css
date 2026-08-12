@@ -1,0 +1,368 @@
+/* ==========================================================================
+   FX_Checker Design Tokens
+   Generated from Figma Style Guide
+   ========================================================================== */
+
+/* Font import — JetBrains Mono (swap for @font-face/self-hosted files if preferred) */
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+
+:root {
+  /* ------------------------------------------------------------------ */
+  /* Typography — font family                                           */
+  /* ------------------------------------------------------------------ */
+  --font-family-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Font weights */
+  --font-weight-regular: 400;
+  --font-weight-medium:  500;
+  --font-weight-bold:    700;
+
+  /* Text Preset 1 */
+  --text-preset-1-size: 40px;
+  --text-preset-1-line-height: 100%;
+  --text-preset-1-letter-spacing: -0.5px;
+  --text-preset-1-weight: var(--font-weight-bold);
+
+  /* Text Preset 1 (Tablet) */
+  --text-preset-1-tablet-size: 32px;
+  --text-preset-1-tablet-line-height: 100%;
+  --text-preset-1-tablet-letter-spacing: -0.5px;
+  --text-preset-1-tablet-weight: var(--font-weight-bold);
+
+  /* Text Preset 2 */
+  --text-preset-2-size: 20px;
+  --text-preset-2-line-height: 120%;
+  --text-preset-2-letter-spacing: -0.5px;
+  --text-preset-2-weight: var(--font-weight-regular);
+
+  /* Text Preset 2 (Bold) */
+  --text-preset-2-bold-size: 20px;
+  --text-preset-2-bold-line-height: 140%;
+  --text-preset-2-bold-letter-spacing: -0.5px;
+  --text-preset-2-bold-weight: var(--font-weight-bold);
+
+  /* Text Preset 3 */
+  --text-preset-3-size: 16px;
+  --text-preset-3-line-height: 120%;
+  --text-preset-3-letter-spacing: 1px;
+  --text-preset-3-weight: var(--font-weight-regular);
+
+  /* Text Preset 3 (Medium) */
+  --text-preset-3-medium-size: 16px;
+  --text-preset-3-medium-line-height: 120%;
+  --text-preset-3-medium-letter-spacing: 1px;
+  --text-preset-3-medium-weight: var(--font-weight-medium);
+
+  /* Text Preset 3 (Bold) */
+  --text-preset-3-bold-size: 16px;
+  --text-preset-3-bold-line-height: 110%;
+  --text-preset-3-bold-letter-spacing: 1px;
+  --text-preset-3-bold-weight: var(--font-weight-bold);
+
+  /* Text Preset 4 */
+  --text-preset-4-size: 14px;
+  --text-preset-4-line-height: 120%;
+  --text-preset-4-letter-spacing: 1px;
+  --text-preset-4-weight: var(--font-weight-regular);
+
+  /* Text Preset 5 */
+  --text-preset-5-size: 12px;
+  --text-preset-5-line-height: 120%;
+  --text-preset-5-letter-spacing: 0.5px;
+  --text-preset-5-weight: var(--font-weight-regular);
+
+  /* Text Preset 5 (Medium) */
+  --text-preset-5-medium-size: 12px;
+  --text-preset-5-medium-line-height: 130%;
+  --text-preset-5-medium-letter-spacing: 0.5px;
+  --text-preset-5-medium-weight: var(--font-weight-medium);
+
+  /* Text Preset 6 */
+  --text-preset-6-size: 10px;
+  --text-preset-6-line-height: 100%;
+  --text-preset-6-letter-spacing: 0px;
+  --text-preset-6-weight: var(--font-weight-regular);
+  /* ------------------------------------------------------------------ */
+  /* Neutral                                                            */
+  /* ------------------------------------------------------------------ */
+  --color-neutral-900: #0A0A0A;
+  --color-neutral-700: #171719;
+  --color-neutral-600: #202022;
+  --color-neutral-500: #2E2E2E;
+  --color-neutral-400: #3D3D3D;
+  --color-neutral-300: #454547;
+  --color-neutral-200: #9D9D9D;
+  --color-neutral-100: #C6C6C6;
+  --color-neutral-50:  #FFFFFF;
+
+  /* ------------------------------------------------------------------ */
+  /* Lime                                                                */
+  /* ------------------------------------------------------------------ */
+  --color-lime-500: #CEF739;
+  --color-lime-800: #283300;
+
+  /* ------------------------------------------------------------------ */
+  /* Green                                                               */
+  /* ------------------------------------------------------------------ */
+  --color-green-500: #42EB05;
+
+  /* ------------------------------------------------------------------ */
+  /* Red                                                                 */
+  /* ------------------------------------------------------------------ */
+  --color-red-500: #FF4141;
+
+  /* ------------------------------------------------------------------ */
+  /* Spacing scale                                                       */
+  /* ------------------------------------------------------------------ */
+  --spacing-0:    0px;
+  --spacing-025:  2px;
+  --spacing-050:  4px;
+  --spacing-075:  6px;
+  --spacing-100:  8px;
+  --spacing-125:  10px;
+  --spacing-150:  12px;
+  --spacing-200:  16px;
+  --spacing-250:  20px;
+  --spacing-300:  24px;
+  --spacing-400:  32px;
+  --spacing-500:  40px;
+  --spacing-600:  48px;
+  --spacing-800:  64px;
+  --spacing-1000: 80px;
+  --spacing-1200: 96px;
+  --spacing-1400: 112px;
+  --spacing-1600: 128px;
+  --spacing-1800: 140px;
+}
+
+/* ==========================================================================
+   Utility classes — Colors
+   Usage: <div class="bg-lime-500 text-neutral-900">...</div>
+   ========================================================================== */
+
+/* Background colors */
+.bg-neutral-900 { background-color: var(--color-neutral-900); }
+.bg-neutral-700 { background-color: var(--color-neutral-700); }
+.bg-neutral-600 { background-color: var(--color-neutral-600); }
+.bg-neutral-500 { background-color: var(--color-neutral-500); }
+.bg-neutral-400 { background-color: var(--color-neutral-400); }
+.bg-neutral-300 { background-color: var(--color-neutral-300); }
+.bg-neutral-200 { background-color: var(--color-neutral-200); }
+.bg-neutral-100 { background-color: var(--color-neutral-100); }
+.bg-neutral-50  { background-color: var(--color-neutral-50); }
+
+.bg-lime-500 { background-color: var(--color-lime-500); }
+.bg-lime-800 { background-color: var(--color-lime-800); }
+
+.bg-green-500 { background-color: var(--color-green-500); }
+
+.bg-red-500 { background-color: var(--color-red-500); }
+
+/* Text colors */
+.text-neutral-900 { color: var(--color-neutral-900); }
+.text-neutral-700 { color: var(--color-neutral-700); }
+.text-neutral-600 { color: var(--color-neutral-600); }
+.text-neutral-500 { color: var(--color-neutral-500); }
+.text-neutral-400 { color: var(--color-neutral-400); }
+.text-neutral-300 { color: var(--color-neutral-300); }
+.text-neutral-200 { color: var(--color-neutral-200); }
+.text-neutral-100 { color: var(--color-neutral-100); }
+.text-neutral-50  { color: var(--color-neutral-50); }
+
+.text-lime-500 { color: var(--color-lime-500); }
+.text-lime-800 { color: var(--color-lime-800); }
+
+.text-green-500 { color: var(--color-green-500); }
+
+.text-red-500 { color: var(--color-red-500); }
+
+/* Border colors */
+.border-neutral-900 { border-color: var(--color-neutral-900); }
+.border-neutral-700 { border-color: var(--color-neutral-700); }
+.border-neutral-600 { border-color: var(--color-neutral-600); }
+.border-neutral-500 { border-color: var(--color-neutral-500); }
+.border-neutral-400 { border-color: var(--color-neutral-400); }
+.border-neutral-300 { border-color: var(--color-neutral-300); }
+.border-neutral-200 { border-color: var(--color-neutral-200); }
+.border-neutral-100 { border-color: var(--color-neutral-100); }
+.border-neutral-50  { border-color: var(--color-neutral-50); }
+
+.border-lime-500 { border-color: var(--color-lime-500); }
+.border-lime-800 { border-color: var(--color-lime-800); }
+
+.border-green-500 { border-color: var(--color-green-500); }
+
+.border-red-500 { border-color: var(--color-red-500); }
+
+/* ==========================================================================
+   Utility classes — Spacing
+   Usage: <div class="p-200 mb-400">...</div>
+   Covers padding (p), margin (m), and gap for flex/grid layouts
+   ========================================================================== */
+
+/* Padding — all sides */
+.p-0    { padding: var(--spacing-0); }
+.p-025  { padding: var(--spacing-025); }
+.p-050  { padding: var(--spacing-050); }
+.p-075  { padding: var(--spacing-075); }
+.p-100  { padding: var(--spacing-100); }
+.p-125  { padding: var(--spacing-125); }
+.p-150  { padding: var(--spacing-150); }
+.p-200  { padding: var(--spacing-200); }
+.p-250  { padding: var(--spacing-250); }
+.p-300  { padding: var(--spacing-300); }
+.p-400  { padding: var(--spacing-400); }
+.p-500  { padding: var(--spacing-500); }
+.p-600  { padding: var(--spacing-600); }
+.p-800  { padding: var(--spacing-800); }
+.p-1000 { padding: var(--spacing-1000); }
+.p-1200 { padding: var(--spacing-1200); }
+.p-1400 { padding: var(--spacing-1400); }
+.p-1600 { padding: var(--spacing-1600); }
+.p-1800 { padding: var(--spacing-1800); }
+
+/* Margin — all sides */
+.m-0    { margin: var(--spacing-0); }
+.m-025  { margin: var(--spacing-025); }
+.m-050  { margin: var(--spacing-050); }
+.m-075  { margin: var(--spacing-075); }
+.m-100  { margin: var(--spacing-100); }
+.m-125  { margin: var(--spacing-125); }
+.m-150  { margin: var(--spacing-150); }
+.m-200  { margin: var(--spacing-200); }
+.m-250  { margin: var(--spacing-250); }
+.m-300  { margin: var(--spacing-300); }
+.m-400  { margin: var(--spacing-400); }
+.m-500  { margin: var(--spacing-500); }
+.m-600  { margin: var(--spacing-600); }
+.m-800  { margin: var(--spacing-800); }
+.m-1000 { margin: var(--spacing-1000); }
+.m-1200 { margin: var(--spacing-1200); }
+.m-1400 { margin: var(--spacing-1400); }
+.m-1600 { margin: var(--spacing-1600); }
+.m-1800 { margin: var(--spacing-1800); }
+
+/* Gap — for flex/grid layouts */
+.gap-0    { gap: var(--spacing-0); }
+.gap-025  { gap: var(--spacing-025); }
+.gap-050  { gap: var(--spacing-050); }
+.gap-075  { gap: var(--spacing-075); }
+.gap-100  { gap: var(--spacing-100); }
+.gap-125  { gap: var(--spacing-125); }
+.gap-150  { gap: var(--spacing-150); }
+.gap-200  { gap: var(--spacing-200); }
+.gap-250  { gap: var(--spacing-250); }
+.gap-300  { gap: var(--spacing-300); }
+.gap-400  { gap: var(--spacing-400); }
+.gap-500  { gap: var(--spacing-500); }
+.gap-600  { gap: var(--spacing-600); }
+.gap-800  { gap: var(--spacing-800); }
+.gap-1000 { gap: var(--spacing-1000); }
+.gap-1200 { gap: var(--spacing-1200); }
+.gap-1400 { gap: var(--spacing-1400); }
+.gap-1600 { gap: var(--spacing-1600); }
+.gap-1800 { gap: var(--spacing-1800); }
+
+/* ==========================================================================
+   Typography — Text Presets
+   Usage: <h1 class="text-preset-1">...</h1>
+   All presets use JetBrains Mono; only weight/size/line-height/spacing change
+   ========================================================================== */
+
+.text-preset-1 {
+  font-family: var(--font-family-mono);
+  font-weight: var(--text-preset-1-weight);
+  font-size: var(--text-preset-1-size);
+  line-height: var(--text-preset-1-line-height);
+  letter-spacing: var(--text-preset-1-letter-spacing);
+}
+
+/* Swap to tablet size under this breakpoint — adjust as needed */
+@media (max-width: 1024px) {
+  .text-preset-1 {
+    font-size: var(--text-preset-1-tablet-size);
+    line-height: var(--text-preset-1-tablet-line-height);
+    letter-spacing: var(--text-preset-1-tablet-letter-spacing);
+  }
+}
+
+/* Standalone tablet class, if you want to apply it explicitly instead of via media query */
+.text-preset-1-tablet {
+  font-family: var(--font-family-mono);
+  font-weight: var(--text-preset-1-tablet-weight);
+  font-size: var(--text-preset-1-tablet-size);
+  line-height: var(--text-preset-1-tablet-line-height);
+  letter-spacing: var(--text-preset-1-tablet-letter-spacing);
+}
+
+.text-preset-2 {
+  font-family: var(--font-family-mono);
+  font-weight: var(--text-preset-2-weight);
+  font-size: var(--text-preset-2-size);
+  line-height: var(--text-preset-2-line-height);
+  letter-spacing: var(--text-preset-2-letter-spacing);
+}
+
+.text-preset-2-bold {
+  font-family: var(--font-family-mono);
+  font-weight: var(--text-preset-2-bold-weight);
+  font-size: var(--text-preset-2-bold-size);
+  line-height: var(--text-preset-2-bold-line-height);
+  letter-spacing: var(--text-preset-2-bold-letter-spacing);
+}
+
+.text-preset-3 {
+  font-family: var(--font-family-mono);
+  font-weight: var(--text-preset-3-weight);
+  font-size: var(--text-preset-3-size);
+  line-height: var(--text-preset-3-line-height);
+  letter-spacing: var(--text-preset-3-letter-spacing);
+}
+
+.text-preset-3-medium {
+  font-family: var(--font-family-mono);
+  font-weight: var(--text-preset-3-medium-weight);
+  font-size: var(--text-preset-3-medium-size);
+  line-height: var(--text-preset-3-medium-line-height);
+  letter-spacing: var(--text-preset-3-medium-letter-spacing);
+}
+
+.text-preset-3-bold {
+  font-family: var(--font-family-mono);
+  font-weight: var(--text-preset-3-bold-weight);
+  font-size: var(--text-preset-3-bold-size);
+  line-height: var(--text-preset-3-bold-line-height);
+  letter-spacing: var(--text-preset-3-bold-letter-spacing);
+}
+
+.text-preset-4 {
+  font-family: var(--font-family-mono);
+  font-weight: var(--text-preset-4-weight);
+  font-size: var(--text-preset-4-size);
+  line-height: var(--text-preset-4-line-height);
+  letter-spacing: var(--text-preset-4-letter-spacing);
+}
+
+.text-preset-5 {
+  font-family: var(--font-family-mono);
+  font-weight: var(--text-preset-5-weight);
+  font-size: var(--text-preset-5-size);
+  line-height: var(--text-preset-5-line-height);
+  letter-spacing: var(--text-preset-5-letter-spacing);
+}
+
+.text-preset-5-medium {
+  font-family: var(--font-family-mono);
+  font-weight: var(--text-preset-5-medium-weight);
+  font-size: var(--text-preset-5-medium-size);
+  line-height: var(--text-preset-5-medium-line-height);
+  letter-spacing: var(--text-preset-5-medium-letter-spacing);
+}
+
+.text-preset-6 {
+  font-family: var(--font-family-mono);
+  font-weight: var(--text-preset-6-weight);
+  font-size: var(--text-preset-6-size);
+  line-height: var(--text-preset-6-line-height);
+  letter-spacing: var(--text-preset-6-letter-spacing);
+}
